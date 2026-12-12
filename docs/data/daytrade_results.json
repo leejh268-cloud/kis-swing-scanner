@@ -1,254 +1,236 @@
 {
-  "generated_at": "2026-12-08T14:00:06.666268",
+  "generated_at": "2026-12-12T14:00:16.857940",
   "candidates": [
     {
-      "code": "462330",
-      "name": "KODEX 2차전지산업레버리지",
-      "score": 76,
-      "current_price": 722,
+      "code": "252670",
+      "name": "KODEX 200선물인버스2X",
+      "score": 79,
+      "current_price": 115,
       "entry_price_range": [
-        718,
-        726
+        114,
+        116
       ],
-      "target_price": 747,
-      "stop_loss_price": 704,
+      "target_price": 119,
+      "stop_loss_price": 112,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 14.97,
+      "change_rate_pct": 11.65,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
     },
     {
-      "code": "233740",
-      "name": "KODEX 코스닥150레버리지",
-      "score": 75,
-      "current_price": 4360,
+      "code": "114800",
+      "name": "KODEX 인버스",
+      "score": 78,
+      "current_price": 1307,
       "entry_price_range": [
-        4340,
-        4380
+        1300,
+        1314
       ],
-      "target_price": 4515,
-      "stop_loss_price": 4250,
+      "target_price": 1353,
+      "stop_loss_price": 1274,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 4.31,
+      "change_rate_pct": 6.09,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
     },
     {
-      "code": "0193T0",
-      "name": "KODEX SK하이닉스단일종목레버리지",
-      "score": 73,
-      "current_price": 4650,
+      "code": "252710",
+      "name": "TIGER 200선물인버스2X",
+      "score": 77,
+      "current_price": 125,
       "entry_price_range": [
-        4625,
-        4675
+        124,
+        126
       ],
-      "target_price": 4815,
-      "stop_loss_price": 4535,
+      "target_price": 129,
+      "stop_loss_price": 122,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 3.45,
+      "change_rate_pct": 12.61,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
     },
     {
-      "code": "443670",
-      "name": "에스피소프트",
-      "score": 72,
-      "current_price": 9810,
+      "code": "251340",
+      "name": "KODEX 코스닥150선물인버스",
+      "score": 74,
+      "current_price": 2770,
       "entry_price_range": [
-        9760,
-        9860
+        2755,
+        2785
       ],
-      "target_price": 10150,
-      "stop_loss_price": 9560,
+      "target_price": 2865,
+      "stop_loss_price": 2700,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 27.73,
+      "change_rate_pct": 4.73,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
     },
     {
-      "code": "053300",
-      "name": "한국정보인증",
+      "code": "0091L0",
+      "name": "엔키화이트햇",
       "score": 71,
-      "current_price": 11080,
+      "current_price": 55100,
       "entry_price_range": [
-        11020,
-        11140
+        54800,
+        55400
       ],
-      "target_price": 11470,
-      "stop_loss_price": 10800,
+      "target_price": 57000,
+      "stop_loss_price": 53700,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 1.28,
+      "change_rate_pct": 233.94,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
     },
     {
-      "code": "229200",
-      "name": "KODEX 코스닥150",
+      "code": "126640",
+      "name": "화신정공",
       "score": 70,
-      "current_price": 11700,
+      "current_price": 3610,
       "entry_price_range": [
-        11640,
-        11760
+        3590,
+        3630
       ],
-      "target_price": 12110,
-      "stop_loss_price": 11410,
+      "target_price": 3735,
+      "stop_loss_price": 3520,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 2.36,
+      "change_rate_pct": 18.75,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
     },
     {
-      "code": "271160",
-      "name": "하나에어로",
-      "score": 68,
-      "current_price": 7700,
+      "code": "Q530107",
+      "name": "삼성 인버스 2X 코스닥150 선물 ETN",
+      "score": 69,
+      "current_price": 2060,
       "entry_price_range": [
-        7660,
-        7740
+        2050,
+        2070
       ],
-      "target_price": 7970,
-      "stop_loss_price": 7510,
+      "target_price": 2130,
+      "stop_loss_price": 2010,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 10.79,
+      "change_rate_pct": 9.46,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
     },
     {
-      "code": "122630",
-      "name": "KODEX 레버리지",
-      "score": 67,
-      "current_price": 57195,
-      "entry_price_range": [
-        56900,
-        57500
-      ],
-      "target_price": 59200,
-      "stop_loss_price": 55800,
-      "expected_return_pct": 3.5,
-      "risk_pct": -2.5,
-      "change_rate_pct": 2.02,
-      "in_volume_rank": true,
-      "in_investor_rank": false,
-      "expected_timing": "당일 장중 (익일 오전까지)"
-    },
-    {
-      "code": "0195S0",
-      "name": "TIGER SK하이닉스단일종목레버리지",
-      "score": 61,
-      "current_price": 3945,
-      "entry_price_range": [
-        3925,
-        3965
-      ],
-      "target_price": 4085,
-      "stop_loss_price": 3845,
-      "expected_return_pct": 3.5,
-      "risk_pct": -2.5,
-      "change_rate_pct": 3.41,
-      "in_volume_rank": true,
-      "in_investor_rank": false,
-      "expected_timing": "당일 장중 (익일 오전까지)"
-    },
-    {
-      "code": "069500",
-      "name": "KODEX 200",
+      "code": "Q520099",
+      "name": "미래에셋 인버스 2X 반도체 ETN",
       "score": 60,
-      "current_price": 82580,
+      "current_price": 5145,
       "entry_price_range": [
-        82200,
-        83000
+        5120,
+        5170
       ],
-      "target_price": 85500,
-      "stop_loss_price": 80500,
+      "target_price": 5330,
+      "stop_loss_price": 5020,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 1.0,
+      "change_rate_pct": 15.1,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
     },
     {
-      "code": "471800",
-      "name": "에이엘로봇",
+      "code": "125490",
+      "name": "한라캐스트",
       "score": 60,
-      "current_price": 16380,
+      "current_price": 14990,
       "entry_price_range": [
-        16300,
-        16460
+        14920,
+        15060
       ],
-      "target_price": 16950,
-      "stop_loss_price": 15970,
+      "target_price": 15510,
+      "stop_loss_price": 14620,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 15.6,
+      "change_rate_pct": 3.38,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
     },
     {
-      "code": "090710",
-      "name": "휴림로봇",
+      "code": "138360",
+      "name": "앤로보틱스",
       "score": 60,
-      "current_price": 7560,
+      "current_price": 1328,
       "entry_price_range": [
-        7520,
-        7600
+        1321,
+        1335
       ],
-      "target_price": 7820,
-      "stop_loss_price": 7370,
+      "target_price": 1374,
+      "stop_loss_price": 1295,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 3.56,
+      "change_rate_pct": 3.59,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
     },
     {
-      "code": "412570",
-      "name": "TIGER 2차전지TOP10레버리지",
+      "code": "289220",
+      "name": "자이언트스텝",
       "score": 60,
-      "current_price": 848,
+      "current_price": 2150,
       "entry_price_range": [
-        844,
-        852
+        2140,
+        2160
       ],
-      "target_price": 878,
-      "stop_loss_price": 827,
+      "target_price": 2225,
+      "stop_loss_price": 2095,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 14.13,
+      "change_rate_pct": 7.82,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
     },
     {
-      "code": "058850",
-      "name": "KTcs",
+      "code": "0197X0",
+      "name": "SOL SK하이닉스선물단일종목인버스2X",
       "score": 60,
-      "current_price": 2515,
+      "current_price": 8450,
       "entry_price_range": [
-        2500,
-        2530
+        8410,
+        8490
       ],
-      "target_price": 2605,
-      "stop_loss_price": 2450,
+      "target_price": 8750,
+      "stop_loss_price": 8240,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 6.34,
+      "change_rate_pct": 15.75,
+      "in_volume_rank": true,
+      "in_investor_rank": false,
+      "expected_timing": "당일 장중 (익일 오전까지)"
+    },
+    {
+      "code": "123310",
+      "name": "TIGER 인버스",
+      "score": 60,
+      "current_price": 1453,
+      "entry_price_range": [
+        1446,
+        1460
+      ],
+      "target_price": 1504,
+      "stop_loss_price": 1417,
+      "expected_return_pct": 3.5,
+      "risk_pct": -2.5,
+      "change_rate_pct": 5.75,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
