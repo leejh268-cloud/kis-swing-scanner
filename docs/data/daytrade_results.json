@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:30:47.550022",
+  "generated_at": "2026-12-20T14:00:05.834625",
   "candidates": [
     {
       "code": "0012G0",
@@ -92,37 +92,19 @@
       "expected_timing": "당일 장중 (익일 오전까지)"
     },
     {
-      "code": "122350",
-      "name": "삼기",
+      "code": "379810",
+      "name": "KODEX 미국나스닥100",
       "score": 60,
-      "current_price": 2265,
+      "current_price": 24005,
       "entry_price_range": [
-        2255,
-        2275
+        23900,
+        24150
       ],
-      "target_price": 2345,
-      "stop_loss_price": 2210,
+      "target_price": 24850,
+      "stop_loss_price": 23400,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 4.62,
-      "in_volume_rank": true,
-      "in_investor_rank": false,
-      "expected_timing": "당일 장중 (익일 오전까지)"
-    },
-    {
-      "code": "054920",
-      "name": "한컴위드",
-      "score": 60,
-      "current_price": 7100,
-      "entry_price_range": [
-        7060,
-        7140
-      ],
-      "target_price": 7350,
-      "stop_loss_price": 6920,
-      "expected_return_pct": 3.5,
-      "risk_pct": -2.5,
-      "change_rate_pct": 8.9,
+      "change_rate_pct": 1.52,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
@@ -146,24 +128,6 @@
       "expected_timing": "당일 장중 (익일 오전까지)"
     },
     {
-      "code": "379810",
-      "name": "KODEX 미국나스닥100",
-      "score": 60,
-      "current_price": 24005,
-      "entry_price_range": [
-        23900,
-        24150
-      ],
-      "target_price": 24850,
-      "stop_loss_price": 23400,
-      "expected_return_pct": 3.5,
-      "risk_pct": -2.5,
-      "change_rate_pct": 1.52,
-      "in_volume_rank": true,
-      "in_investor_rank": false,
-      "expected_timing": "당일 장중 (익일 오전까지)"
-    },
-    {
       "code": "049480",
       "name": "오픈베이스",
       "score": 60,
@@ -182,6 +146,24 @@
       "expected_timing": "당일 장중 (익일 오전까지)"
     },
     {
+      "code": "122350",
+      "name": "삼기",
+      "score": 60,
+      "current_price": 2265,
+      "entry_price_range": [
+        2255,
+        2275
+      ],
+      "target_price": 2345,
+      "stop_loss_price": 2210,
+      "expected_return_pct": 3.5,
+      "risk_pct": -2.5,
+      "change_rate_pct": 4.62,
+      "in_volume_rank": true,
+      "in_investor_rank": false,
+      "expected_timing": "당일 장중 (익일 오전까지)"
+    },
+    {
       "code": "Q520099",
       "name": "미래에셋 인버스 2X 반도체 ETN",
       "score": 60,
@@ -195,6 +177,24 @@
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
       "change_rate_pct": 1.41,
+      "in_volume_rank": true,
+      "in_investor_rank": false,
+      "expected_timing": "당일 장중 (익일 오전까지)"
+    },
+    {
+      "code": "054920",
+      "name": "한컴위드",
+      "score": 60,
+      "current_price": 7100,
+      "entry_price_range": [
+        7060,
+        7140
+      ],
+      "target_price": 7350,
+      "stop_loss_price": 6920,
+      "expected_return_pct": 3.5,
+      "risk_pct": -2.5,
+      "change_rate_pct": 8.9,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
