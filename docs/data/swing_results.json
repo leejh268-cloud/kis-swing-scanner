@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-20T15:44:37.454708",
+  "generated_at": "2026-12-21T15:44:36.984966",
   "scanned_count": 63,
   "universe_count": 63,
   "signal_count": 0,
   "market_regime": {
     "KOSPI": {
       "bullish": false,
-      "close": 5150.48,
-      "ma50": 5359.86
+      "close": 5290.34,
+      "ma50": 5337.98
     },
     "KOSDAQ": {
       "bullish": true,
-      "close": 746.92,
-      "ma50": 723.27
+      "close": 759.19,
+      "ma50": 721.47
     }
   },
   "results": [],
