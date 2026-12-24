@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-24T09:30:14.573257",
+  "generated_at": "2026-12-24T12:30:45.732663",
   "candidates": [
     {
       "code": "027360",
       "name": "아주IB투자",
       "score": 75,
-      "current_price": 4555,
+      "current_price": 4915,
       "entry_price_range": [
-        4530,
-        4580
+        4890,
+        4940
       ],
-      "target_price": 4715,
-      "stop_loss_price": 4440,
+      "target_price": 5090,
+      "stop_loss_price": 4790,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 10.56,
+      "change_rate_pct": 19.3,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
@@ -22,17 +22,17 @@
     {
       "code": "0158J0",
       "name": "제논",
-      "score": 73,
-      "current_price": 17510,
+      "score": 74,
+      "current_price": 23850,
       "entry_price_range": [
-        17420,
-        17600
+        23750,
+        23950
       ],
-      "target_price": 18120,
-      "stop_loss_price": 17070,
+      "target_price": 24700,
+      "stop_loss_price": 23250,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 118.88,
+      "change_rate_pct": 198.12,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
@@ -40,17 +40,17 @@
     {
       "code": "126640",
       "name": "화신정공",
-      "score": 71,
-      "current_price": 4540,
+      "score": 72,
+      "current_price": 4415,
       "entry_price_range": [
-        4515,
-        4565
+        4395,
+        4435
       ],
-      "target_price": 4700,
-      "stop_loss_price": 4425,
+      "target_price": 4570,
+      "stop_loss_price": 4305,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 17.46,
+      "change_rate_pct": 14.23,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
@@ -58,53 +58,17 @@
     {
       "code": "480200",
       "name": "인터엑스",
-      "score": 70,
-      "current_price": 12030,
-      "entry_price_range": [
-        11970,
-        12090
-      ],
-      "target_price": 12450,
-      "stop_loss_price": 11730,
-      "expected_return_pct": 3.5,
-      "risk_pct": -2.5,
-      "change_rate_pct": 2.21,
-      "in_volume_rank": true,
-      "in_investor_rank": false,
-      "expected_timing": "당일 장중 (익일 오전까지)"
-    },
-    {
-      "code": "273940",
-      "name": "데스틴파워",
       "score": 69,
-      "current_price": 9430,
+      "current_price": 12050,
       "entry_price_range": [
-        9380,
-        9480
+        11990,
+        12110
       ],
-      "target_price": 9760,
-      "stop_loss_price": 9190,
+      "target_price": 12470,
+      "stop_loss_price": 11750,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 9.02,
-      "in_volume_rank": true,
-      "in_investor_rank": false,
-      "expected_timing": "당일 장중 (익일 오전까지)"
-    },
-    {
-      "code": "0193T0",
-      "name": "KODEX SK하이닉스단일종목레버리지",
-      "score": 68,
-      "current_price": 4150,
-      "entry_price_range": [
-        4130,
-        4170
-      ],
-      "target_price": 4295,
-      "stop_loss_price": 4045,
-      "expected_return_pct": 3.5,
-      "risk_pct": -2.5,
-      "change_rate_pct": 2.85,
+      "change_rate_pct": 2.38,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
@@ -112,107 +76,35 @@
     {
       "code": "122630",
       "name": "KODEX 레버리지",
-      "score": 65,
-      "current_price": 55885,
+      "score": 68,
+      "current_price": 55495,
       "entry_price_range": [
-        55600,
-        56200
+        55200,
+        55800
       ],
-      "target_price": 57800,
-      "stop_loss_price": 54500,
+      "target_price": 57400,
+      "stop_loss_price": 54100,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 2.9,
+      "change_rate_pct": 2.18,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
     },
     {
-      "code": "012030",
-      "name": "DB",
-      "score": 63,
-      "current_price": 2695,
+      "code": "360750",
+      "name": "TIGER 미국S&P500",
+      "score": 66,
+      "current_price": 24505,
       "entry_price_range": [
-        2680,
-        2710
+        24400,
+        24650
       ],
-      "target_price": 2790,
-      "stop_loss_price": 2630,
+      "target_price": 25350,
+      "stop_loss_price": 23900,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 10.45,
-      "in_volume_rank": true,
-      "in_investor_rank": false,
-      "expected_timing": "당일 장중 (익일 오전까지)"
-    },
-    {
-      "code": "377030",
-      "name": "비트맥스",
-      "score": 60,
-      "current_price": 1933,
-      "entry_price_range": [
-        1923,
-        1943
-      ],
-      "target_price": 2000,
-      "stop_loss_price": 1885,
-      "expected_return_pct": 3.5,
-      "risk_pct": -2.5,
-      "change_rate_pct": 22.5,
-      "in_volume_rank": true,
-      "in_investor_rank": false,
-      "expected_timing": "당일 장중 (익일 오전까지)"
-    },
-    {
-      "code": "0193W0",
-      "name": "KODEX 삼성전자단일종목레버리지",
-      "score": 60,
-      "current_price": 5215,
-      "entry_price_range": [
-        5190,
-        5240
-      ],
-      "target_price": 5400,
-      "stop_loss_price": 5080,
-      "expected_return_pct": 3.5,
-      "risk_pct": -2.5,
-      "change_rate_pct": 2.56,
-      "in_volume_rank": true,
-      "in_investor_rank": false,
-      "expected_timing": "당일 장중 (익일 오전까지)"
-    },
-    {
-      "code": "090460",
-      "name": "비에이치",
-      "score": 60,
-      "current_price": 19710,
-      "entry_price_range": [
-        19610,
-        19810
-      ],
-      "target_price": 20400,
-      "stop_loss_price": 19220,
-      "expected_return_pct": 3.5,
-      "risk_pct": -2.5,
-      "change_rate_pct": 21.59,
-      "in_volume_rank": true,
-      "in_investor_rank": false,
-      "expected_timing": "당일 장중 (익일 오전까지)"
-    },
-    {
-      "code": "488080",
-      "name": "TIGER 반도체TOP10레버리지",
-      "score": 60,
-      "current_price": 13865,
-      "entry_price_range": [
-        13800,
-        13930
-      ],
-      "target_price": 14350,
-      "stop_loss_price": 13520,
-      "expected_return_pct": 3.5,
-      "risk_pct": -2.5,
-      "change_rate_pct": 1.84,
+      "change_rate_pct": 1.03,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
@@ -220,35 +112,107 @@
     {
       "code": "069500",
       "name": "KODEX 200",
-      "score": 60,
-      "current_price": 81895,
+      "score": 65,
+      "current_price": 81605,
       "entry_price_range": [
-        81500,
-        82300
+        81200,
+        82000
       ],
-      "target_price": 84800,
-      "stop_loss_price": 79800,
+      "target_price": 84500,
+      "stop_loss_price": 79600,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 1.37,
+      "change_rate_pct": 1.02,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
     },
     {
-      "code": "396500",
-      "name": "TIGER 반도체TOP10",
-      "score": 60,
-      "current_price": 25410,
+      "code": "273940",
+      "name": "데스틴파워",
+      "score": 64,
+      "current_price": 9300,
       "entry_price_range": [
-        25300,
-        25550
+        9250,
+        9350
       ],
-      "target_price": 26300,
-      "stop_loss_price": 24750,
+      "target_price": 9630,
+      "stop_loss_price": 9070,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 1.6,
+      "change_rate_pct": 7.51,
+      "in_volume_rank": true,
+      "in_investor_rank": false,
+      "expected_timing": "당일 장중 (익일 오전까지)"
+    },
+    {
+      "code": "379800",
+      "name": "KODEX 미국S&P500",
+      "score": 63,
+      "current_price": 22210,
+      "entry_price_range": [
+        22100,
+        22300
+      ],
+      "target_price": 23000,
+      "stop_loss_price": 21650,
+      "expected_return_pct": 3.5,
+      "risk_pct": -2.5,
+      "change_rate_pct": 1.0,
+      "in_volume_rank": true,
+      "in_investor_rank": false,
+      "expected_timing": "당일 장중 (익일 오전까지)"
+    },
+    {
+      "code": "Q530107",
+      "name": "삼성 인버스 2X 코스닥150 선물 ETN",
+      "score": 61,
+      "current_price": 1878,
+      "entry_price_range": [
+        1869,
+        1887
+      ],
+      "target_price": 1944,
+      "stop_loss_price": 1831,
+      "expected_return_pct": 3.5,
+      "risk_pct": -2.5,
+      "change_rate_pct": 1.57,
+      "in_volume_rank": true,
+      "in_investor_rank": false,
+      "expected_timing": "당일 장중 (익일 오전까지)"
+    },
+    {
+      "code": "0091L0",
+      "name": "엔키화이트햇",
+      "score": 60,
+      "current_price": 101800,
+      "entry_price_range": [
+        101300,
+        102300
+      ],
+      "target_price": 105400,
+      "stop_loss_price": 99300,
+      "expected_return_pct": 3.5,
+      "risk_pct": -2.5,
+      "change_rate_pct": 5.27,
+      "in_volume_rank": true,
+      "in_investor_rank": false,
+      "expected_timing": "당일 장중 (익일 오전까지)"
+    },
+    {
+      "code": "379810",
+      "name": "KODEX 미국나스닥100",
+      "score": 60,
+      "current_price": 24655,
+      "entry_price_range": [
+        24550,
+        24800
+      ],
+      "target_price": 25500,
+      "stop_loss_price": 24050,
+      "expected_return_pct": 3.5,
+      "risk_pct": -2.5,
+      "change_rate_pct": 1.57,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
@@ -257,16 +221,52 @@
       "code": "005930",
       "name": "삼성전자",
       "score": 60,
-      "current_price": 183100,
+      "current_price": 183700,
       "entry_price_range": [
-        182200,
-        184000
+        182800,
+        184600
       ],
-      "target_price": 189500,
-      "stop_loss_price": 178500,
+      "target_price": 190100,
+      "stop_loss_price": 179100,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 1.27,
+      "change_rate_pct": 1.6,
+      "in_volume_rank": true,
+      "in_investor_rank": false,
+      "expected_timing": "당일 장중 (익일 오전까지)"
+    },
+    {
+      "code": "0193W0",
+      "name": "KODEX 삼성전자단일종목레버리지",
+      "score": 60,
+      "current_price": 5245,
+      "entry_price_range": [
+        5220,
+        5270
+      ],
+      "target_price": 5430,
+      "stop_loss_price": 5110,
+      "expected_return_pct": 3.5,
+      "risk_pct": -2.5,
+      "change_rate_pct": 3.15,
+      "in_volume_rank": true,
+      "in_investor_rank": false,
+      "expected_timing": "당일 장중 (익일 오전까지)"
+    },
+    {
+      "code": "012030",
+      "name": "DB",
+      "score": 60,
+      "current_price": 2480,
+      "entry_price_range": [
+        2470,
+        2490
+      ],
+      "target_price": 2565,
+      "stop_loss_price": 2420,
+      "expected_return_pct": 3.5,
+      "risk_pct": -2.5,
+      "change_rate_pct": 1.64,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
