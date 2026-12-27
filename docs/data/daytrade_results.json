@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:30:14.240414",
+  "generated_at": "2026-12-27T12:30:46.226671",
   "candidates": [
     {
       "code": "0158J0",
@@ -164,55 +164,19 @@
       "expected_timing": "당일 장중 (익일 오전까지)"
     },
     {
-      "code": "488080",
-      "name": "TIGER 반도체TOP10레버리지",
+      "code": "100790",
+      "name": "미래에셋벤처투자",
       "score": 60,
-      "current_price": 13760,
+      "current_price": 23350,
       "entry_price_range": [
-        13690,
-        13830
+        23250,
+        23450
       ],
-      "target_price": 14240,
-      "stop_loss_price": 13420,
+      "target_price": 24150,
+      "stop_loss_price": 22750,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 1.07,
-      "in_volume_rank": true,
-      "in_investor_rank": false,
-      "expected_timing": "당일 장중 (익일 오전까지)"
-    },
-    {
-      "code": "0193W0",
-      "name": "KODEX 삼성전자단일종목레버리지",
-      "score": 60,
-      "current_price": 5245,
-      "entry_price_range": [
-        5220,
-        5270
-      ],
-      "target_price": 5430,
-      "stop_loss_price": 5110,
-      "expected_return_pct": 3.5,
-      "risk_pct": -2.5,
-      "change_rate_pct": 3.15,
-      "in_volume_rank": true,
-      "in_investor_rank": false,
-      "expected_timing": "당일 장중 (익일 오전까지)"
-    },
-    {
-      "code": "0167A0",
-      "name": "SOL AI반도체TOP2플러스",
-      "score": 60,
-      "current_price": 12240,
-      "entry_price_range": [
-        12180,
-        12300
-      ],
-      "target_price": 12670,
-      "stop_loss_price": 11930,
-      "expected_return_pct": 3.5,
-      "risk_pct": -2.5,
-      "change_rate_pct": 1.49,
+      "change_rate_pct": 9.88,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
@@ -236,19 +200,55 @@
       "expected_timing": "당일 장중 (익일 오전까지)"
     },
     {
-      "code": "100790",
-      "name": "미래에셋벤처투자",
+      "code": "488080",
+      "name": "TIGER 반도체TOP10레버리지",
       "score": 60,
-      "current_price": 23350,
+      "current_price": 13760,
       "entry_price_range": [
-        23250,
-        23450
+        13690,
+        13830
       ],
-      "target_price": 24150,
-      "stop_loss_price": 22750,
+      "target_price": 14240,
+      "stop_loss_price": 13420,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 9.88,
+      "change_rate_pct": 1.07,
+      "in_volume_rank": true,
+      "in_investor_rank": false,
+      "expected_timing": "당일 장중 (익일 오전까지)"
+    },
+    {
+      "code": "0167A0",
+      "name": "SOL AI반도체TOP2플러스",
+      "score": 60,
+      "current_price": 12240,
+      "entry_price_range": [
+        12180,
+        12300
+      ],
+      "target_price": 12670,
+      "stop_loss_price": 11930,
+      "expected_return_pct": 3.5,
+      "risk_pct": -2.5,
+      "change_rate_pct": 1.49,
+      "in_volume_rank": true,
+      "in_investor_rank": false,
+      "expected_timing": "당일 장중 (익일 오전까지)"
+    },
+    {
+      "code": "0193W0",
+      "name": "KODEX 삼성전자단일종목레버리지",
+      "score": 60,
+      "current_price": 5245,
+      "entry_price_range": [
+        5220,
+        5270
+      ],
+      "target_price": 5430,
+      "stop_loss_price": 5110,
+      "expected_return_pct": 3.5,
+      "risk_pct": -2.5,
+      "change_rate_pct": 3.15,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
