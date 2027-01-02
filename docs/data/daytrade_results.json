@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:00:05.489376",
+  "generated_at": "2027-01-02T09:30:15.136485",
   "candidates": [
     {
       "code": "252670",
@@ -200,55 +200,19 @@
       "expected_timing": "당일 장중 (익일 오전까지)"
     },
     {
-      "code": "027360",
-      "name": "아주IB투자",
+      "code": "0012G0",
+      "name": "다비오",
       "score": 60,
-      "current_price": 5300,
+      "current_price": 17930,
       "entry_price_range": [
-        5270,
-        5330
+        17840,
+        18020
       ],
-      "target_price": 5490,
-      "stop_loss_price": 5170,
+      "target_price": 18560,
+      "stop_loss_price": 17480,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 2.51,
-      "in_volume_rank": true,
-      "in_investor_rank": false,
-      "expected_timing": "당일 장중 (익일 오전까지)"
-    },
-    {
-      "code": "462010",
-      "name": "TIGER 2차전지소재Fn",
-      "score": 60,
-      "current_price": 4740,
-      "entry_price_range": [
-        4715,
-        4765
-      ],
-      "target_price": 4905,
-      "stop_loss_price": 4620,
-      "expected_return_pct": 3.5,
-      "risk_pct": -2.5,
-      "change_rate_pct": 6.16,
-      "in_volume_rank": true,
-      "in_investor_rank": false,
-      "expected_timing": "당일 장중 (익일 오전까지)"
-    },
-    {
-      "code": "208370",
-      "name": "셀바스헬스케어",
-      "score": 60,
-      "current_price": 2655,
-      "entry_price_range": [
-        2640,
-        2670
-      ],
-      "target_price": 2750,
-      "stop_loss_price": 2590,
-      "expected_return_pct": 3.5,
-      "risk_pct": -2.5,
-      "change_rate_pct": 12.74,
+      "change_rate_pct": 8.86,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
@@ -267,6 +231,42 @@
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
       "change_rate_pct": 6.67,
+      "in_volume_rank": true,
+      "in_investor_rank": false,
+      "expected_timing": "당일 장중 (익일 오전까지)"
+    },
+    {
+      "code": "027360",
+      "name": "아주IB투자",
+      "score": 60,
+      "current_price": 5300,
+      "entry_price_range": [
+        5270,
+        5330
+      ],
+      "target_price": 5490,
+      "stop_loss_price": 5170,
+      "expected_return_pct": 3.5,
+      "risk_pct": -2.5,
+      "change_rate_pct": 2.51,
+      "in_volume_rank": true,
+      "in_investor_rank": false,
+      "expected_timing": "당일 장중 (익일 오전까지)"
+    },
+    {
+      "code": "412570",
+      "name": "TIGER 2차전지TOP10레버리지",
+      "score": 60,
+      "current_price": 936,
+      "entry_price_range": [
+        931,
+        941
+      ],
+      "target_price": 969,
+      "stop_loss_price": 913,
+      "expected_return_pct": 3.5,
+      "risk_pct": -2.5,
+      "change_rate_pct": 5.52,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
