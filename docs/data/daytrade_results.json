@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T09:30:15.136485",
+  "generated_at": "2027-01-02T12:30:46.878561",
   "candidates": [
     {
       "code": "252670",
@@ -200,24 +200,6 @@
       "expected_timing": "당일 장중 (익일 오전까지)"
     },
     {
-      "code": "0012G0",
-      "name": "다비오",
-      "score": 60,
-      "current_price": 17930,
-      "entry_price_range": [
-        17840,
-        18020
-      ],
-      "target_price": 18560,
-      "stop_loss_price": 17480,
-      "expected_return_pct": 3.5,
-      "risk_pct": -2.5,
-      "change_rate_pct": 8.86,
-      "in_volume_rank": true,
-      "in_investor_rank": false,
-      "expected_timing": "당일 장중 (익일 오전까지)"
-    },
-    {
       "code": "053300",
       "name": "한국정보인증",
       "score": 60,
@@ -236,19 +218,19 @@
       "expected_timing": "당일 장중 (익일 오전까지)"
     },
     {
-      "code": "027360",
-      "name": "아주IB투자",
+      "code": "0015S0",
+      "name": "페스카로",
       "score": 60,
-      "current_price": 5300,
+      "current_price": 15410,
       "entry_price_range": [
-        5270,
-        5330
+        15330,
+        15490
       ],
-      "target_price": 5490,
-      "stop_loss_price": 5170,
+      "target_price": 15950,
+      "stop_loss_price": 15020,
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
-      "change_rate_pct": 2.51,
+      "change_rate_pct": 19.36,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
@@ -267,6 +249,24 @@
       "expected_return_pct": 3.5,
       "risk_pct": -2.5,
       "change_rate_pct": 5.52,
+      "in_volume_rank": true,
+      "in_investor_rank": false,
+      "expected_timing": "당일 장중 (익일 오전까지)"
+    },
+    {
+      "code": "027360",
+      "name": "아주IB투자",
+      "score": 60,
+      "current_price": 5300,
+      "entry_price_range": [
+        5270,
+        5330
+      ],
+      "target_price": 5490,
+      "stop_loss_price": 5170,
+      "expected_return_pct": 3.5,
+      "risk_pct": -2.5,
+      "change_rate_pct": 2.51,
       "in_volume_rank": true,
       "in_investor_rank": false,
       "expected_timing": "당일 장중 (익일 오전까지)"
